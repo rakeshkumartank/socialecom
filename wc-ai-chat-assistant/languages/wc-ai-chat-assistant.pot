@@ -1,0 +1,45 @@
+# Copyright (C) 2024 Jules
+# This file is distributed under the same license as the WooCommerce AI Chat Assistant package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce AI Chat Assistant 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wc-ai-chat-assistant\n"
+"POT-Creation-Date: 2024-08-17 00:30:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#. Plugin Name of the plugin/theme
+msgid "WooCommerce AI Chat Assistant"
+msgstr ""
+
+#: admin/class-wc-ai-chat-admin.php
+msgid "AI Chat"
+msgstr ""
+
+#: admin/class-wc-ai-chat-admin.php
+msgid "Settings"
+msgstr ""
+
+#: admin/class-wc-ai-chat-admin.php
+msgid "OpenAI API Settings"
+msgstr ""
+
+#: admin/class-wc-ai-chat-admin.php
+msgid "OpenAI API Key"
+msgstr ""
+
+#: admin/class-wc-ai-chat-admin.php
+msgid "Enter your OpenAI API key. It will be stored encrypted."
+msgstr ""
+
+#: assets/js/admin.js (via wp_localize_script)
+msgid "Ask me anything about your store data!"
+msgstr ""
+
+#: assets/js/admin.js (via wp_localize_script)
+msgid "An unexpected error occurred."
+msgstr ""
